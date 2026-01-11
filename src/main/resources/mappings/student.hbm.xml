@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+        "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+
+	<class name="es.ilerna.M0486.ra3.pt1.code.example.domain.Student" table="student">
+		<id name="id" type="int">
+			<generator class="identity"/>
+		</id>
+		
+		<property name="dni" column="dni" type="string"/>
+		<property name="firstName" column="first_name" type="string"/>
+		<property name="lastName" column="last_name" type="string"/>
+		<property name="age" column="age" type="int"/>
+	</class>
+
+</hibernate-mapping>
